@@ -1,0 +1,325 @@
+---
+title: "Phenotypic Antimicrobial Resistance Analysis"
+subtitle: "A Descriptive Analysis of 19 Enterococcus faecium Isolates"
+date: today
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    embed-resources: true
+    theme: cosmo
+    code-fold: false
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+# Load packages and import analysis outputs
+
+library(tidyverse)
+library(knitr)
+
+# Import cleaned dataset and summary tables
+
+amr_data <- read_csv(
+  "data/cleaned/amr_analysis.csv",
+  show_col_types = FALSE
+)
+
+overall_summary <- read_csv(
+  "output/tables/01_overall_summary.csv",
+  show_col_types = FALSE
+)
+
+resistance_summary <- read_csv(
+  "output/tables/02_resistance_summary.csv",
+  show_col_types = FALSE
+)
+
+sir_summary <- read_csv(
+  "output/tables/03_sir_summary.csv",
+  show_col_types = FALSE
+)
+```
+
+# 1. Introduction
+
+Antimicrobial resistance (AMR) is an important public health concern. Phenotypic antimicrobial susceptibility testing provides laboratory-based information about bacterial susceptibility to different antibiotics.
+
+This project presents a descriptive analysis of phenotypic antimicrobial susceptibility testing results from 19 *Enterococcus faecium* isolates across 18 antibiotics.
+
+The analysis uses R to clean, process, summarise, and visualise laboratory data, combining the data manipulation capabilities of the **Tidyverse** with the specialised antimicrobial resistance functions of the **AMR** package.
+
+The main objectives are to:
+
+- Describe the overall distribution of susceptible, intermediate, and resistant interpretations.
+- Calculate observed resistance percentages for individual antibiotics.
+- Compare S/I/R distributions across antibiotics.
+- Explore susceptibility patterns across individual isolates.
+
+# 2. Data Source and Study Scope
+
+The data were obtained from the publicly available Zenodo dataset:
+
+*A whole-genome sequencing dataset of nanopore raw signals for bacterial genotyping and methylation analysis – further information on AMR and BioProject.*
+
+**Source:** [Zenodo – DOI: 10.5281/zenodo.17542640](https://doi.org/10.5281/zenodo.17542640)
+
+The original workbook contains three worksheets:
+
+- Sheet 1: *Enterococcus faecium* (EF)
+- Sheet 2: *Klebsiella pneumoniae* (KP)
+- Sheet 3: *Staphylococcus aureus* (SA)
+
+**Only Sheet 1, containing the *Enterococcus faecium* results, was included in this project.** The other two worksheets were outside the scope of the analysis.
+
+According to the source description, the original susceptibility interpretations were based on minimum inhibitory concentration (MIC) values and EUCAST 2023 guidelines, using species- and antibiotic-specific breakpoints.
+
+The source interpretations were retained, with `*R` harmonised to `I` according to the source's stated interpretation.
+
+## 2.1 Dataset Overview
+
+The final cleaned dataset contains:
+
+```{r}
+dataset_overview <- tibble(
+  Characteristic = c(
+    "Bacterial species",
+    "Number of isolates",
+    "Number of antibiotics",
+    "Total observations"
+  ),
+  Value = c(
+    "Enterococcus faecium",
+    n_distinct(amr_data$isolate),
+    n_distinct(amr_data$antibiotic),
+    nrow(amr_data)
+  )
+)
+
+kable(
+  dataset_overview,
+  col.names = c("Characteristic", "Value"),
+  caption = "Overview of the cleaned dataset"
+)
+```
+
+Each isolate was tested against 18 antibiotics, producing 342 isolate–antibiotic observations.
+
+Combination-related tests and the high-level gentamicin resistance screening test were excluded from the primary analysis.
+
+# 3. Data Processing and Analytical Methods
+
+The analysis was conducted using two R scripts.
+
+## 3.1 Data Cleaning
+
+The first script, `01_data_cleaning.R`, performed the following steps:
+
+1.  Imported the *Enterococcus faecium* worksheet using `readxl`.
+2.  Extracted isolate identifiers and measurement types from the original two-row headers.
+3.  Restructured the data into a tidy format using `pivot_longer()` and `pivot_wider()`.
+4.  Standardised column names using `janitor`.
+5.  Cleaned antibiotic names, isolate identifiers, and interpretation values.
+6.  Excluded combination-related tests and the high-level gentamicin screening test.
+7.  Harmonised the original interpretations into S/I/R categories.
+8.  Validated the cleaned dataset and exported it as a CSV file.
+
+## 3.2 Descriptive Analysis
+
+The second script, `02_data_analysis.R`, imported the cleaned dataset and performed descriptive analysis.
+
+The **Tidyverse** was used for data manipulation, grouping, summarisation, and visualisation.
+
+The **AMR** package was used to:
+
+- Convert susceptibility interpretations into the specialised S/I/R data type using `as.sir()`.
+- Verify the resulting data type using `is.sir()`.
+- Calculate resistance percentages using `resistance()`.
+- Calculate individual S/I/R proportions using `proportion_R()`, `proportion_I()`, and `proportion_S()`.
+- Apply consistent susceptibility colours using `scale_fill_sir()`.
+
+The analysis generated three summary tables and four visualisations.
+
+# 4. Results
+
+## 4.1 Overall Distribution of Antimicrobial Susceptibility
+
+The overall distribution of susceptibility interpretations across the 342 observations is presented below.
+
+```{r}
+overall_summary |>
+  mutate(
+    percentage = round(percentage, 2)
+  ) |>
+  kable(
+    col.names = c(
+      "Interpretation",
+      "Count",
+      "Percentage (%)"
+    ),
+    caption = "Overall distribution of antimicrobial susceptibility"
+  )
+```
+
+The results show that 61.11% of observations were classified as resistant, 31.87% as susceptible, and 7.02% as intermediate.
+
+![Figure 1. Overall distribution of antimicrobial susceptibility.](output/figures/01_overall_sir_distribution.png){fig-align="center" width="90%"}
+
+## 4.2 Observed Resistance Percentage by Antibiotic
+
+The observed resistance percentage was calculated separately for each antibiotic.
+
+```{r}
+resistance_summary |>
+  mutate(
+    resistance_percentage = round(
+      resistance_percentage,
+      2
+    )
+  ) |>
+  kable(
+    col.names = c(
+      "Antibiotic",
+      "Total tests",
+      "Resistant",
+      "Resistance (%)"
+    ),
+    caption = "Observed resistance percentage by antibiotic"
+  )
+```
+
+Complete resistance (100%) was observed for eight antibiotics: Ampicillin, Ampicillin/Sulbactam, Benzylpenicillin, Cefuroxim, Cefuroxim-Axetil, Imipenem, Levofloxacin, and Moxifloxacin.
+
+Clindamycin and Erythromycin each showed 94.74% resistance, while Vancomycin showed 78.95%.
+
+No resistant interpretations were recorded for Linezolid, Nitrofurantoin, Quinupristin/Dalfopristin, Tigecycline, or Trimethoprim/Sulfamethoxazol.
+
+![Figure 2. Observed resistance percentage by antibiotic.](output/figures/02_resistance_by_antibiotic.png){fig-align="center" width="95%"}
+
+## 4.3 Susceptibility Distribution by Antibiotic
+
+The distribution of resistant, intermediate, and susceptible interpretations provides additional information beyond resistance percentages alone.
+
+```{r}
+sir_summary |>
+  mutate(
+    across(
+      starts_with("percentage_"),
+      ~ round(.x, 2)
+    )
+  ) |>
+  select(
+    antibiotic,
+    total_R,
+    total_I,
+    total_S,
+    total_tests,
+    percentage_R,
+    percentage_I,
+    percentage_S
+  ) |>
+  kable(
+    col.names = c(
+      "Antibiotic",
+      "R",
+      "I",
+      "S",
+      "Total",
+      "R (%)",
+      "I (%)",
+      "S (%)"
+    ),
+    caption = "Susceptibility distribution by antibiotic"
+  )
+```
+
+Notable observations include:
+
+- Vancomycin showed 78.95% resistance and 21.05% susceptibility.
+- Teicoplanin showed 73.68% susceptibility and 26.32% resistance.
+- Tetracyclin showed 94.74% susceptibility and 5.26% resistance.
+- Nitrofurantoin showed 78.95% susceptibility and 21.05% intermediate interpretations.
+- All Trimethoprim/Sulfamethoxazol results were intermediate.
+- Linezolid, Tigecycline, and Quinupristin/Dalfopristin showed 100% susceptibility in the analysed isolates.
+
+![Figure 3. Antimicrobial susceptibility distribution by antibiotic.](output/figures/03_sir_distribution_by_antibiotic.png){fig-align="center" width="95%"}
+
+## 4.4 Susceptibility Patterns Across Individual Isolates
+
+The heatmap presents the susceptibility interpretation for each isolate–antibiotic combination.
+
+Each cell represents one laboratory result, allowing individual patterns of susceptibility and resistance to be explored across the 19 isolates.
+
+![Figure 4. Antimicrobial susceptibility patterns across isolates.](output/figures/04_isolate_susceptibility_heatmap.png){fig-align="center" width="100%"}
+
+# 5. Key Findings
+
+The descriptive analysis identified the following patterns:
+
+- Resistance accounted for 61.11% of all recorded observations.
+- Eight antibiotics showed 100% resistance among the analysed isolates.
+- Clindamycin and Erythromycin each showed 94.74% resistance.
+- Vancomycin showed 78.95% resistance.
+- Teicoplanin showed a lower observed resistance percentage of 26.32%.
+- Linezolid, Tigecycline, and Quinupristin/Dalfopristin showed exclusively susceptible interpretations.
+- Trimethoprim/Sulfamethoxazol showed exclusively intermediate interpretations.
+
+These findings describe the susceptibility results in the analysed dataset and should not be interpreted as population-level resistance estimates or comparative clinical effectiveness.
+
+# 6. Limitations
+
+Several limitations should be considered when interpreting the findings:
+
+1.  **Small sample size:** Only 19 *Enterococcus faecium* isolates were analysed. The resulting percentages are descriptive and should not be considered reliable population-level estimates.
+
+2.  **Limited representativeness:** The dataset is not a representative national AMR surveillance sample. Findings cannot be generalised to the wider *E. faecium* population.
+
+3.  **Source-based interpretations:** Original laboratory interpretations were retained rather than independently recalculated from MIC values. The analysis therefore depends on the interpretation criteria and reporting conventions used by the original source.
+
+4.  **Descriptive analysis:** The project does not establish causal relationships or population-level resistance patterns.
+
+5.  **Clinical relevance:** Findings should not be used to make clinical treatment recommendations.
+
+6.  **Isolate-level data:** If multiple isolates originated from the same patient, observations may not be statistically independent. Patient-level information was not incorporated into this analysis.
+
+7.  **Limited scope:** Only the *E. faecium* worksheet and 18 selected antibiotics were included. Combination-related tests and the high-level gentamicin screening test were excluded.
+
+# 7. Reproducibility and Project Structure
+
+The project is organised into two R scripts:
+
+- `01_data_cleaning.R`: imports, cleans, validates, and exports the primary dataset.
+- `02_data_analysis.R`: performs descriptive analysis, exports summary tables, and generates figures.
+
+The analysis requires the following R packages:
+
+```{r}
+# Required packages
+
+packages <- c(
+  "tidyverse",
+  "readxl",
+  "janitor",
+  "AMR"
+)
+
+packages
+```
+
+To reproduce the analysis, install the required packages and run the two scripts in order from the project root directory.
+
+The Quarto document reads the resulting cleaned dataset, summary tables, and figures to present the findings in a single report.
+
+# 8. Conclusion
+
+This project demonstrates a reproducible workflow for processing and exploring phenotypic antimicrobial susceptibility testing data using R.
+
+By combining the data manipulation and visualisation capabilities of the **Tidyverse** with the specialised microbiological functions of the **AMR** package, the analysis provides a structured description of susceptibility patterns across 19 *Enterococcus faecium* isolates.
+
+The results highlight substantial observed resistance to several tested antibiotics, while also demonstrating the importance of reporting susceptible, intermediate, and resistant interpretations together.
+
+Given the small and non-representative sample, these findings should be considered exploratory and descriptive rather than representative of wider antimicrobial resistance patterns.
