@@ -1,0 +1,343 @@
+antibiotic,isolate,interpret,mic,interpretation
+Benzylpenicillin,EF22,R,>= 64,R
+Benzylpenicillin,EF23,R,>= 64,R
+Benzylpenicillin,EF24,R,>= 64,R
+Benzylpenicillin,EF25,R,>= 64,R
+Benzylpenicillin,EF26,R,>= 64,R
+Benzylpenicillin,EF27,R,>= 64,R
+Benzylpenicillin,EF28,R,>= 64,R
+Benzylpenicillin,EF29,R,>= 64,R
+Benzylpenicillin,EF30,R,>= 64,R
+Benzylpenicillin,EF31,R,>= 64,R
+Benzylpenicillin,EF32,R,>= 64,R
+Benzylpenicillin,EF33,R,>= 64,R
+Benzylpenicillin,EF34,R,>= 64,R
+Benzylpenicillin,EF35,R,>= 64,R
+Benzylpenicillin,EF36,R,32,R
+Benzylpenicillin,EF37,R,>= 64,R
+Benzylpenicillin,EF38,R,>= 64,R
+Benzylpenicillin,EF39,R,>= 64,R
+Benzylpenicillin,EF40,R,>= 64,R
+Ampicillin,EF22,R,>= 32,R
+Ampicillin,EF23,R,>= 32,R
+Ampicillin,EF24,R,>= 32,R
+Ampicillin,EF25,R,>= 32,R
+Ampicillin,EF26,R,>= 32,R
+Ampicillin,EF27,R,>= 32,R
+Ampicillin,EF28,R,>= 32,R
+Ampicillin,EF29,R,>= 32,R
+Ampicillin,EF30,R,>= 32,R
+Ampicillin,EF31,R,>= 32,R
+Ampicillin,EF32,R,>= 32,R
+Ampicillin,EF33,R,>= 32,R
+Ampicillin,EF34,R,>= 32,R
+Ampicillin,EF35,R,>= 32,R
+Ampicillin,EF36,R,>= 32,R
+Ampicillin,EF37,R,>= 32,R
+Ampicillin,EF38,R,>= 32,R
+Ampicillin,EF39,R,>= 32,R
+Ampicillin,EF40,R,>= 32,R
+Ampicillin/Sulbactam,EF22,R,>= 32,R
+Ampicillin/Sulbactam,EF23,R,>= 32,R
+Ampicillin/Sulbactam,EF24,R,>= 32,R
+Ampicillin/Sulbactam,EF25,R,>= 32,R
+Ampicillin/Sulbactam,EF26,R,>= 32,R
+Ampicillin/Sulbactam,EF27,R,>= 32,R
+Ampicillin/Sulbactam,EF28,R,>= 32,R
+Ampicillin/Sulbactam,EF29,R,>= 32,R
+Ampicillin/Sulbactam,EF30,R,>= 32,R
+Ampicillin/Sulbactam,EF31,R,>= 32,R
+Ampicillin/Sulbactam,EF32,R,>= 32,R
+Ampicillin/Sulbactam,EF33,R,>= 32,R
+Ampicillin/Sulbactam,EF34,R,>= 32,R
+Ampicillin/Sulbactam,EF35,R,>= 32,R
+Ampicillin/Sulbactam,EF36,R,>= 32,R
+Ampicillin/Sulbactam,EF37,R,>= 32,R
+Ampicillin/Sulbactam,EF38,R,>= 32,R
+Ampicillin/Sulbactam,EF39,R,>= 32,R
+Ampicillin/Sulbactam,EF40,R,>= 32,R
+Cefuroxim,EF22,R,>= 64,R
+Cefuroxim,EF23,R,>= 64,R
+Cefuroxim,EF24,R,>= 64,R
+Cefuroxim,EF25,R,>= 64,R
+Cefuroxim,EF26,R,>= 64,R
+Cefuroxim,EF27,R,>= 64,R
+Cefuroxim,EF28,R,>= 64,R
+Cefuroxim,EF29,R,>= 64,R
+Cefuroxim,EF30,R,>= 64,R
+Cefuroxim,EF31,R,>= 64,R
+Cefuroxim,EF32,R,>= 64,R
+Cefuroxim,EF33,R,>= 64,R
+Cefuroxim,EF34,R,>= 64,R
+Cefuroxim,EF35,R,>= 64,R
+Cefuroxim,EF36,R,>= 64,R
+Cefuroxim,EF37,R,>= 64,R
+Cefuroxim,EF38,R,>= 64,R
+Cefuroxim,EF39,R,>= 64,R
+Cefuroxim,EF40,R,>= 64,R
+Cefuroxim-Axetil,EF22,R,>= 64,R
+Cefuroxim-Axetil,EF23,R,>= 64,R
+Cefuroxim-Axetil,EF24,R,>= 64,R
+Cefuroxim-Axetil,EF25,R,>= 64,R
+Cefuroxim-Axetil,EF26,R,>= 64,R
+Cefuroxim-Axetil,EF27,R,>= 64,R
+Cefuroxim-Axetil,EF28,R,>= 64,R
+Cefuroxim-Axetil,EF29,R,>= 64,R
+Cefuroxim-Axetil,EF30,R,>= 64,R
+Cefuroxim-Axetil,EF31,R,>= 64,R
+Cefuroxim-Axetil,EF32,R,>= 64,R
+Cefuroxim-Axetil,EF33,R,>= 64,R
+Cefuroxim-Axetil,EF34,R,>= 64,R
+Cefuroxim-Axetil,EF35,R,>= 64,R
+Cefuroxim-Axetil,EF36,R,>= 64,R
+Cefuroxim-Axetil,EF37,R,>= 64,R
+Cefuroxim-Axetil,EF38,R,>= 64,R
+Cefuroxim-Axetil,EF39,R,>= 64,R
+Cefuroxim-Axetil,EF40,R,>= 64,R
+Imipenem,EF22,R,>= 16,R
+Imipenem,EF23,R,>= 16,R
+Imipenem,EF24,R,>= 16,R
+Imipenem,EF25,R,>= 16,R
+Imipenem,EF26,R,>= 16,R
+Imipenem,EF27,R,>= 16,R
+Imipenem,EF28,R,>= 16,R
+Imipenem,EF29,R,>= 16,R
+Imipenem,EF30,R,>= 16,R
+Imipenem,EF31,R,>= 16,R
+Imipenem,EF32,R,>= 16,R
+Imipenem,EF33,R,>= 16,R
+Imipenem,EF34,R,>= 16,R
+Imipenem,EF35,R,>= 16,R
+Imipenem,EF36,R,>= 16,R
+Imipenem,EF37,R,>= 16,R
+Imipenem,EF38,R,>= 16,R
+Imipenem,EF39,R,>= 16,R
+Imipenem,EF40,R,>= 16,R
+Levofloxacin,EF22,R,>= 8,R
+Levofloxacin,EF23,R,>= 8,R
+Levofloxacin,EF24,R,>= 8,R
+Levofloxacin,EF25,R,>= 8,R
+Levofloxacin,EF26,R,>= 8,R
+Levofloxacin,EF27,R,>= 8,R
+Levofloxacin,EF28,R,>= 8,R
+Levofloxacin,EF29,R,>= 8,R
+Levofloxacin,EF30,R,>= 8,R
+Levofloxacin,EF31,R,>= 8,R
+Levofloxacin,EF32,R,>= 8,R
+Levofloxacin,EF33,R,>= 8,R
+Levofloxacin,EF34,R,>= 8,R
+Levofloxacin,EF35,R,>= 8,R
+Levofloxacin,EF36,R,>= 8,R
+Levofloxacin,EF37,R,>= 8,R
+Levofloxacin,EF38,R,>= 8,R
+Levofloxacin,EF39,R,>= 8,R
+Levofloxacin,EF40,R,>= 8,R
+Moxifloxacin,EF22,R,>= 8,R
+Moxifloxacin,EF23,R,>= 8,R
+Moxifloxacin,EF24,R,>= 8,R
+Moxifloxacin,EF25,R,>= 8,R
+Moxifloxacin,EF26,R,>= 8,R
+Moxifloxacin,EF27,R,>= 8,R
+Moxifloxacin,EF28,R,>= 8,R
+Moxifloxacin,EF29,R,>= 8,R
+Moxifloxacin,EF30,R,>= 8,R
+Moxifloxacin,EF31,R,>= 8,R
+Moxifloxacin,EF32,R,>= 8,R
+Moxifloxacin,EF33,R,>= 8,R
+Moxifloxacin,EF34,R,>= 8,R
+Moxifloxacin,EF35,R,>= 8,R
+Moxifloxacin,EF36,R,>= 8,R
+Moxifloxacin,EF37,R,>= 8,R
+Moxifloxacin,EF38,R,>= 8,R
+Moxifloxacin,EF39,R,>= 8,R
+Moxifloxacin,EF40,R,>= 8,R
+Erythromycin,EF22,R,>= 8,R
+Erythromycin,EF23,R,>= 8,R
+Erythromycin,EF24,*R,4,I
+Erythromycin,EF25,R,>= 8,R
+Erythromycin,EF26,R,>= 8,R
+Erythromycin,EF27,R,>= 8,R
+Erythromycin,EF28,R,>= 8,R
+Erythromycin,EF29,R,>= 8,R
+Erythromycin,EF30,R,>= 8,R
+Erythromycin,EF31,R,>= 8,R
+Erythromycin,EF32,R,>= 8,R
+Erythromycin,EF33,R,>= 8,R
+Erythromycin,EF34,R,>= 8,R
+Erythromycin,EF35,R,>= 8,R
+Erythromycin,EF36,R,>= 8,R
+Erythromycin,EF37,R,>= 8,R
+Erythromycin,EF38,R,>= 8,R
+Erythromycin,EF39,R,>= 8,R
+Erythromycin,EF40,R,>= 8,R
+Clindamycin,EF22,R,>= 4,R
+Clindamycin,EF23,R,>= 4,R
+Clindamycin,EF24,S,0.25,S
+Clindamycin,EF25,R,>= 4,R
+Clindamycin,EF26,R,>= 4,R
+Clindamycin,EF27,R,>= 4,R
+Clindamycin,EF28,R,>= 4,R
+Clindamycin,EF29,R,>= 4,R
+Clindamycin,EF30,R,>= 4,R
+Clindamycin,EF31,R,>= 4,R
+Clindamycin,EF32,R,>= 4,R
+Clindamycin,EF33,R,>= 4,R
+Clindamycin,EF34,R,>= 4,R
+Clindamycin,EF35,R,>= 4,R
+Clindamycin,EF36,R,>= 4,R
+Clindamycin,EF37,R,>= 4,R
+Clindamycin,EF38,R,>= 4,R
+Clindamycin,EF39,R,>= 4,R
+Clindamycin,EF40,R,>= 4,R
+Quinupristin/Dalfopristin,EF22,S,0.5,S
+Quinupristin/Dalfopristin,EF23,S,0.5,S
+Quinupristin/Dalfopristin,EF24,S,0.5,S
+Quinupristin/Dalfopristin,EF25,S,0.5,S
+Quinupristin/Dalfopristin,EF26,S,0.5,S
+Quinupristin/Dalfopristin,EF27,S,0.5,S
+Quinupristin/Dalfopristin,EF28,S,0.5,S
+Quinupristin/Dalfopristin,EF29,S,0.5,S
+Quinupristin/Dalfopristin,EF30,S,0.5,S
+Quinupristin/Dalfopristin,EF31,S,0.5,S
+Quinupristin/Dalfopristin,EF32,S,0.5,S
+Quinupristin/Dalfopristin,EF33,S,0.5,S
+Quinupristin/Dalfopristin,EF34,S,0.5,S
+Quinupristin/Dalfopristin,EF35,S,0.5,S
+Quinupristin/Dalfopristin,EF36,S,0.5,S
+Quinupristin/Dalfopristin,EF37,S,0.5,S
+Quinupristin/Dalfopristin,EF38,S,0.5,S
+Quinupristin/Dalfopristin,EF39,S,0.5,S
+Quinupristin/Dalfopristin,EF40,S,0.5,S
+Linezolid,EF22,S,2,S
+Linezolid,EF23,S,2,S
+Linezolid,EF24,S,2,S
+Linezolid,EF25,S,2,S
+Linezolid,EF26,S,2,S
+Linezolid,EF27,S,2,S
+Linezolid,EF28,S,2,S
+Linezolid,EF29,S,2,S
+Linezolid,EF30,S,2,S
+Linezolid,EF31,S,1,S
+Linezolid,EF32,S,1,S
+Linezolid,EF33,S,1,S
+Linezolid,EF34,S,1,S
+Linezolid,EF35,S,1,S
+Linezolid,EF36,S,1,S
+Linezolid,EF37,S,1,S
+Linezolid,EF38,S,1,S
+Linezolid,EF39,S,1,S
+Linezolid,EF40,S,1,S
+Teicoplanin,EF22,S,<= 0.5,S
+Teicoplanin,EF23,S,<= 0.5,S
+Teicoplanin,EF24,R,>= 32,R
+Teicoplanin,EF25,S,<= 0.5,S
+Teicoplanin,EF26,R,>= 32,R
+Teicoplanin,EF27,R,>= 32,R
+Teicoplanin,EF28,R,>= 32,R
+Teicoplanin,EF29,R,>= 32,R
+Teicoplanin,EF30,S,<= 0.5,S
+Teicoplanin,EF31,S,<= 0.5,S
+Teicoplanin,EF32,S,<= 0.5,S
+Teicoplanin,EF33,S,<= 0.5,S
+Teicoplanin,EF34,S,<= 0.5,S
+Teicoplanin,EF35,S,<= 0.5,S
+Teicoplanin,EF36,S,<= 0.5,S
+Teicoplanin,EF37,S,<= 0.5,S
+Teicoplanin,EF38,S,<= 0.5,S
+Teicoplanin,EF39,S,<= 0.5,S
+Teicoplanin,EF40,S,<= 0.5,S
+Vancomycin,EF22,S,<= 0.5,S
+Vancomycin,EF23,S,1,S
+Vancomycin,EF24,R,>= 32,R
+Vancomycin,EF25,S,<= 0.5,S
+Vancomycin,EF26,R,>= 32,R
+Vancomycin,EF27,R,>= 32,R
+Vancomycin,EF28,R,>= 32,R
+Vancomycin,EF29,R,>= 32,R
+Vancomycin,EF30,S,<= 0.5,S
+Vancomycin,EF31,R,>= 32,R
+Vancomycin,EF32,R,>= 32,R
+Vancomycin,EF33,R,>= 32,R
+Vancomycin,EF34,R,>= 32,R
+Vancomycin,EF35,R,>= 32,R
+Vancomycin,EF36,R,>= 32,R
+Vancomycin,EF37,R,>= 32,R
+Vancomycin,EF38,R,>= 32,R
+Vancomycin,EF39,R,>= 32,R
+Vancomycin,EF40,R,>= 32,R
+Tetracyclin,EF22,S,<= 1,S
+Tetracyclin,EF23,R,>= 16,R
+Tetracyclin,EF24,S,<= 1,S
+Tetracyclin,EF25,S,<= 1,S
+Tetracyclin,EF26,S,<= 1,S
+Tetracyclin,EF27,S,<= 1,S
+Tetracyclin,EF28,S,<= 1,S
+Tetracyclin,EF29,S,<= 1,S
+Tetracyclin,EF30,S,<= 1,S
+Tetracyclin,EF31,S,<= 1,S
+Tetracyclin,EF32,S,<= 1,S
+Tetracyclin,EF33,S,<= 1,S
+Tetracyclin,EF34,S,2,S
+Tetracyclin,EF35,S,<= 1,S
+Tetracyclin,EF36,S,<= 1,S
+Tetracyclin,EF37,S,<= 1,S
+Tetracyclin,EF38,S,<= 1,S
+Tetracyclin,EF39,S,<= 1,S
+Tetracyclin,EF40,S,<= 1,S
+Tigecycline,EF22,S,<= 0.12,S
+Tigecycline,EF23,S,<= 0.12,S
+Tigecycline,EF24,S,<= 0.12,S
+Tigecycline,EF25,S,<= 0.12,S
+Tigecycline,EF26,S,<= 0.12,S
+Tigecycline,EF27,S,<= 0.12,S
+Tigecycline,EF28,S,<= 0.12,S
+Tigecycline,EF29,S,<= 0.12,S
+Tigecycline,EF30,S,<= 0.12,S
+Tigecycline,EF31,S,<= 0.12,S
+Tigecycline,EF32,S,<= 0.12,S
+Tigecycline,EF33,S,<= 0.12,S
+Tigecycline,EF34,S,<= 0.12,S
+Tigecycline,EF35,S,<= 0.12,S
+Tigecycline,EF36,S,<= 0.12,S
+Tigecycline,EF37,S,<= 0.12,S
+Tigecycline,EF38,S,<= 0.12,S
+Tigecycline,EF39,S,<= 0.12,S
+Tigecycline,EF40,S,<= 0.12,S
+Nitrofurantoin,EF22,S,32,S
+Nitrofurantoin,EF23,I,64,I
+Nitrofurantoin,EF24,S,32,S
+Nitrofurantoin,EF25,S,32,S
+Nitrofurantoin,EF26,S,32,S
+Nitrofurantoin,EF27,I,64,I
+Nitrofurantoin,EF28,S,32,S
+Nitrofurantoin,EF29,S,32,S
+Nitrofurantoin,EF30,S,32,S
+Nitrofurantoin,EF31,S,32,S
+Nitrofurantoin,EF32,I,64,I
+Nitrofurantoin,EF33,S,<= 16,S
+Nitrofurantoin,EF34,S,32,S
+Nitrofurantoin,EF35,S,<= 16,S
+Nitrofurantoin,EF36,I,64,I
+Nitrofurantoin,EF37,S,32,S
+Nitrofurantoin,EF38,S,32,S
+Nitrofurantoin,EF39,S,<= 16,S
+Nitrofurantoin,EF40,S,32,S
+Trimethoprim/Sulfamethoxazol,EF22,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF23,*R,40,I
+Trimethoprim/Sulfamethoxazol,EF24,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF25,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF26,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF27,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF28,*R,40,I
+Trimethoprim/Sulfamethoxazol,EF29,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF30,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF31,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF32,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF33,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF34,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF35,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF36,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF37,*R,<= 10,I
+Trimethoprim/Sulfamethoxazol,EF38,*R,<= 10,I
+Trimethoprim/Sulfamethoxazol,EF39,*R,20,I
+Trimethoprim/Sulfamethoxazol,EF40,*R,<= 10,I
