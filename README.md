@@ -189,6 +189,7 @@ phenotypic-amr-enterococcus-faecium/
 ├── 02_data_analysis.R
 ├── AMR_analysis.qmd
 ├── AMR_analysis.html
+├── project.Rproj
 └── README.md
 ```
 
